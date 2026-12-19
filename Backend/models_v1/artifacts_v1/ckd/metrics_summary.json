@@ -1,0 +1,9 @@
+{
+  "module": "ckd",
+  "architecture": "4-qubit RX+RZ + StronglyEntanglingLayers(2)",
+  "n_samples": 400,
+  "accuracy": 1.0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "auroc": 1.0
+}

@@ -1,0 +1,9 @@
+{
+  "module": "hepatitis",
+  "architecture": "4-qubit RY+RZ Ring-CNOT + 3 Layers",
+  "n_samples": 600,
+  "accuracy": 1.0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "auroc": 1.0
+}
